@@ -55,6 +55,7 @@ A tech interview loop has several rounds, and each round grades something differ
 | [Apple Interview Guide](https://github.com/design-gurus/apple-interview-guide) | The whole Apple loop: process, coding, system design, behavioral, levels, and a question bank |
 | [Netflix Interview Guide](https://github.com/design-gurus/netflix-interview-guide) | The whole Netflix loop: process, coding, system design, behavioral, levels, and a question bank |
 | [OpenAI Interview Guide](https://github.com/design-gurus/openai-interview-guide) | The whole OpenAI loop: process, coding, system design, behavioral, levels, and a question bank |
+| [Anthropic Interview Guide](https://github.com/design-gurus/anthropic-interview-guide) | The whole Anthropic loop: process, coding, system design, behavioral, levels, and a question bank |
 
 ## Where to start
 
