@@ -33,6 +33,7 @@ A tech interview loop has several rounds, and each round grades something differ
 | [DevOps and SRE Interview](https://github.com/design-gurus/devops-sre-interview) | The loop round by round: troubleshooting, Linux and networking, SRE system design, and incident response |
 | [Data Engineering Interview](https://github.com/design-gurus/data-engineering-interview) | SQL, data modeling, and pipeline design rounds, with six pipeline design walkthroughs |
 | [Forward Deployed Engineer Interview](https://github.com/design-gurus/forward-deployed-engineer-interview) | The forward deployed engineer loop, the decomposition round, and the loops at five companies |
+| [Forward Deployed Engineer Roadmap](https://github.com/design-gurus/forward-deployed-engineer-roadmap) | Every lesson of the FDE interview in order, step by step, with Anthropic and Google FDE tracks |
 | [Solutions Architect Interview](https://github.com/design-gurus/solutions-architect-interview) | Architecture design, customer discovery, and presentation rounds, with loops at five cloud and data companies |
 
 ## Seniority and behavioral
